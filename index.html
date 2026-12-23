@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tennis Collegium — the international tennis network. Free global connections between coaches, clubs, hotels and academies.">
+<title>Tennis Collegium — The International Tennis Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#103b2d;--forest2:#0a2b21;--forest3:#174b38;--lime:#b8d85a;--lime2:#d5e99a;--paper:#f5f7f1;--white:#fff;--ink:#17251e;--muted:#69766e;--line:#dfe6dc;--shadow:0 18px 50px rgba(8,38,27,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--paper)}h1,h2,h3,.brand{font-family:Manrope,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{background:var(--forest2);color:white;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.1)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.11em;font-size:15px}.mark{width:37px;height:37px;border:1px solid var(--lime);border-radius:50%;display:grid;place-items:center;color:var(--lime);font-weight:800;font-size:12px;letter-spacing:0}.brand small{display:block;color:#b8c8bd;font-size:9px;letter-spacing:.19em;margin-top:3px;font-weight:500}.links{display:flex;align-items:center;gap:27px;font-size:13px;color:#e4ece6}.links a:hover{color:var(--lime)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:4px;background:var(--lime);color:var(--forest2);font-weight:700;font-size:12px;letter-spacing:.04em;border:1px solid var(--lime);transition:.2s}.nav-cta:hover,.btn:hover{background:#d0e88b;transform:translateY(-1px)}.btn.outline{background:transparent;color:white;border-color:rgba(255,255,255,.55)}.btn.dark{background:var(--forest);border-color:var(--forest);color:white}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.hero{background:var(--forest2);color:white;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;min-height:570px;align-items:center;gap:44px;padding:70px 0}.eyebrow{color:var(--lime);font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(42px,5.5vw,70px);line-height:1.03;letter-spacing:-.055em;margin:19px 0 20px;max-width:660px}.hero h1 span{color:var(--lime)}.hero p{color:#d1ddd5;line-height:1.75;font-size:16px;max-width:520px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-note{margin-top:27px;color:#aebfb4;font-size:11px;letter-spacing:.04em}.hero-photo{height:440px;position:relative;border-radius:4px;overflow:hidden;background:#244d3b}.hero-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.83)}.photo-label{position:absolute;bottom:20px;left:20px;background:rgba(8,37,27,.88);padding:14px 17px;border-left:3px solid var(--lime);font-size:12px}.photo-label strong{display:block;color:white;font-size:14px;margin-bottom:3px}.photo-label span{color:#c6d6cc;font-size:11px}
+.trust{background:white;border-bottom:1px solid var(--line)}.trust-row{display:flex;justify-content:space-between;gap:20px;padding:22px 0;align-items:center}.trust-item{font-size:11px;color:var(--muted);letter-spacing:.04em}.trust-item b{color:var(--forest);font-size:12px;display:block;margin-bottom:4px}
+.section{padding:88px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}.section h2{font-size:clamp(30px,3.8vw,44px);line-height:1.12;letter-spacing:-.04em;color:var(--forest2);margin:10px 0}.section-head p{max-width:460px;color:var(--muted);line-height:1.7;font-size:14px;margin:0 0 5px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:white;border:1px solid var(--line);padding:27px;border-radius:5px;min-height:230px;box-shadow:0 5px 20px rgba(10,43,33,.03)}.feature .num{color:#8ba94c;font-family:Manrope;font-size:12px;font-weight:800}.feature h3{color:var(--forest);font-size:19px;margin:23px 0 10px}.feature p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}.feature a{display:inline-block;margin-top:18px;color:var(--forest);font-size:12px;font-weight:700;border-bottom:1px solid var(--lime)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.split-photo{height:440px;border-radius:4px;overflow:hidden}.split-photo img{width:100%;height:100%;object-fit:cover}.split-copy p{color:var(--muted);line-height:1.8;font-size:14px}.checks{display:grid;gap:13px;margin:24px 0}.check{display:flex;gap:11px;font-size:13px;color:#405047}.check i{font-style:normal;background:#e6efcf;color:var(--forest);width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font-size:12px;flex:none}
+.jobs{background:#edf2e9}.job-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.job-toolbar input,.job-toolbar select{border:1px solid #d5dfd3;border-radius:4px;background:white;padding:13px 14px;font:inherit;font-size:12px;color:var(--ink);min-width:170px}.job-toolbar input{flex:1;min-width:230px}.job-list{display:grid;gap:12px}.job{background:white;border:1px solid var(--line);padding:20px 22px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;border-radius:4px}.job h3{font-size:16px;color:var(--forest);margin:0 0 7px}.job-meta{font-size:11px;color:var(--muted);display:flex;gap:13px;flex-wrap:wrap}.job-type{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--forest);background:#edf3df;padding:7px 9px;border-radius:3px}.job-action{display:flex;align-items:center;gap:15px}.job-action .btn{padding:10px 14px}.demo{font-size:10px;color:#8b6a24;margin-top:14px}
+.banner{background:var(--forest);color:white;padding:62px 0}.banner-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.banner h2{font-size:clamp(27px,3vw,38px);margin:0 0 10px;letter-spacing:-.04em}.banner p{color:#d1ddd5;font-size:13px;margin:0;line-height:1.7}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{border-top:2px solid var(--lime);padding-top:18px}.step b{font:800 12px Manrope;color:#8da94d}.step h3{font-size:16px;color:var(--forest);margin:12px 0 8px}.step p{font-size:12px;color:var(--muted);line-height:1.7}
+footer{background:var(--forest2);color:white;padding:55px 0 25px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:45px;padding-bottom:38px}.footer-grid p{color:#b9c9bf;line-height:1.7;font-size:12px;max-width:360px}.footer-grid h4{font-size:11px;color:var(--lime);text-transform:uppercase;letter-spacing:.15em;margin:4px 0 17px}.footer-grid a{display:block;color:#d9e3dc;font-size:12px;margin:10px 0}.copyright{border-top:1px solid rgba(255,255,255,.13);padding-top:20px;color:#8fa398;font-size:10px;display:flex;justify-content:space-between;gap:20px}
+.modal{position:fixed;inset:0;background:rgba(3,20,14,.72);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{background:white;padding:30px;max-width:470px;width:100%;border-radius:5px;position:relative}.modal-box h2{color:var(--forest);margin:0 0 10px}.modal-box p{color:var(--muted);font-size:13px;line-height:1.6}.close{position:absolute;right:15px;top:12px;border:0;background:none;font-size:23px;color:var(--forest)}.modal-box input,.modal-box select,.modal-box textarea{width:100%;padding:12px;border:1px solid var(--line);margin:6px 0 10px;font:inherit;font-size:12px;border-radius:3px}.modal-box label{font-size:11px;color:#4f5c53}.notice{font-size:11px!important;color:#6d7c70!important;background:#f0f4e9;padding:10px;border-radius:3px}
+@media(max-width:1100px){.links{display:none;z-index:1;position:absolute;top:82px;left:0;right:0;background:var(--forest2);padding:20px 24px;flex-direction:column;align-items:flex-start}.links.show{display:flex}.menu{display:block}.nav-cta{display:none}}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;padding:58px 0}.hero-photo{height:340px}.cards{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:30px}.split-photo{height:330px}.steps{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.trust-row{display:grid;grid-template-columns:1fr 1fr}.section{padding:64px 0}.section-head{display:block}.cards{grid-template-columns:1fr}.hero h1{font-size:43px}.hero-photo{height:280px}.job{grid-template-columns:1fr}.job-action{justify-content:space-between}.steps{grid-template-columns:1fr 1fr}.banner-inner{display:block}.banner .btn{margin-top:22px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.copyright{display:block;line-height:2}}
+.contact{background:#fff}.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:27px;transition:.2s}.contact-card:hover{border-color:var(--forest);transform:translateY(-1px)}.contact-card span{display:block;font-size:12px;color:var(--muted)}.contact-card strong{display:block;font:700 clamp(18px,2.2vw,24px) Manrope,sans-serif;letter-spacing:-.02em;color:var(--forest);margin:9px 0 14px;overflow-wrap:anywhere}.contact-card em{font-style:normal;font-size:12px;font-weight:700;color:var(--forest);border-bottom:1px solid var(--lime)}
+.section[id]{scroll-margin-top:82px}.send{display:grid;grid-template-columns:1fr 1fr;gap:10px}.send .btn{cursor:pointer;font-family:inherit}.send .alt{background:white;color:var(--forest);border-color:var(--forest)}.modal{overflow-y:auto}.modal-box{margin:auto}.modal-box textarea{resize:vertical;min-height:76px}.menu,.close,.job-action .btn,.split-copy .btn{cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+@media(max-width:1180px){.links{gap:19px}}@media(max-width:700px){.contact-grid{grid-template-columns:1fr}}
+.nav-cta{white-space:nowrap}.btn{font-family:inherit}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">TC</span><span>TENNIS COLLEGIUM<small>AN IHTA COMPANY</small></span></a>
+<nav class="links" id="navlinks"><a href="#coaches">For Coaches</a><a href="#employers">For Employers</a><a href="#jobs">Find Jobs</a><a href="#how">How It Works</a><a href="#give-back">Give Back</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#join" onclick="openModal('join')">JOIN THE NETWORK — FREE</a><button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">Tennis · People · Opportunity</div><h1>The international <span>tennis network.</span></h1>
+<p>Connecting tennis professionals with clubs, academies, hotels and resorts around the world. Find your next opportunity or meet the right coach — directly and without platform fees.</p>
+<div class="actions"><a class="btn" href="#jobs">EXPLORE OPPORTUNITIES</a><a class="btn outline" href="#employers">I'M HIRING</a></div>
+<div class="hero-note">100% FREE TO JOIN &nbsp;·&nbsp; NO MEMBERSHIP FEES &nbsp;·&nbsp; GLOBAL CONNECTIONS</div></div>
+<div class="hero-photo"><img src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=1400&q=85" alt="Tennis player training on a professional court"><div class="photo-label"><strong>One network. Worldwide possibilities.</strong><span>For coaches, clubs, hotels and academies.</span></div></div>
+</div></section>
+<div class="trust"><div class="wrap trust-row"><div class="trust-item"><b>For tennis professionals</b>Build your profile and apply</div><div class="trust-item"><b>For employers</b>Find and connect with coaches</div><div class="trust-item"><b>Worldwide access</b>International opportunities</div><div class="trust-item"><b>Always free</b>No subscription or listing fees</div></div></div>
+<section class="section" id="coaches"><div class="wrap"><div class="section-head"><div><div class="eyebrow">For coaches</div><h2>Your next chapter starts here.</h2></div><p>Build a professional profile, make your experience visible and discover coaching opportunities across countries, clubs and tennis destinations.</p></div>
+<div class="cards">
+<article class="feature"><div class="num">01 / PROFILE</div><h3>Your professional profile</h3><p>Present your coaching background, playing experience, qualifications, languages and preferred destinations.</p><a href="#join" onclick="openModal('coach')">CREATE A FREE PROFILE →</a></article>
+<article class="feature"><div class="num">02 / OPPORTUNITIES</div><h3>Search without limits</h3><p>Explore international roles by location, position, contract type and the benefits that matter to you.</p><a href="#jobs">BROWSE OPENINGS →</a></article>
+<article class="feature"><div class="num">03 / CONNECTION</div><h3>Apply directly</h3><p>Send applications to clubs, hotels and academies. Your job search and applications remain free.</p><a href="#how">SEE HOW IT WORKS →</a></article>
+</div></div></section>
+<section class="section" id="employers" style="background:#fff"><div class="wrap split">
+<div class="split-photo"><img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=1200&q=85" alt="Player serving on a clay court, seen from above"></div>
+<div class="split-copy"><div class="eyebrow">For clubs · Hotels · Academies</div><h2>Meet the people who move tennis forward.</h2><p>Reach an international network of tennis professionals. Present your organisation, publish vacancies and connect with coaches who match your requirements.</p>
+<div class="checks"><div class="check"><i>✓</i> Create an employer profile at no cost</div><div class="check"><i>✓</i> Publish job opportunities for free</div><div class="check"><i>✓</i> Review applications and contact candidates</div><div class="check"><i>✓</i> Build long-term connections with professionals</div></div>
+<a class="btn dark" href="#join" onclick="openModal('employer')">REGISTER AS AN EMPLOYER — FREE</a></div>
+</div></section>
+<section class="section jobs" id="jobs"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Global opportunities</div><h2>Find your place in tennis.</h2></div><p>Search coaching roles and explore opportunities shared by clubs, academies, hotels and resorts.</p></div>
+<div class="job-toolbar"><input id="jobSearch" placeholder="Search role, employer or keyword…" oninput="filterJobs()"><select id="jobLocation" onchange="filterJobs()"><option value="">All locations</option><option>Europe</option><option>Asia</option><option>Middle East</option><option>North America</option><option>Oceania</option></select><select id="jobType" onchange="filterJobs()"><option value="">All job types</option><option>Full-time</option><option>Seasonal</option><option>Part-time</option></select></div>
+<div class="job-list" id="jobList">
+<article class="job" data-search="head tennis coach academy europe full-time" data-location="Europe" data-type="Full-time"><div><h3>Head Tennis Coach</h3><div class="job-meta"><span>Example Academy</span><span>Europe</span><span>Full-time</span><span>Accommodation: to be confirmed</span></div></div><div class="job-action"><span class="job-type">Coach / Head Coach</span><button class="btn dark" onclick="openModal('apply',this)">REGISTER INTEREST</button></div></article>
+<article class="job" data-search="tennis coach resort asia seasonal" data-location="Asia" data-type="Seasonal"><div><h3>Tennis Coach — Resort Programme</h3><div class="job-meta"><span>Example Resort</span><span>Asia</span><span>Seasonal</span><span>Meals: to be confirmed</span></div></div><div class="job-action"><span class="job-type">Tennis Coach</span><button class="btn dark" onclick="openModal('apply',this)">REGISTER INTEREST</button></div></article>
+<article class="job" data-search="junior tennis coach middle east full-time" data-location="Middle East" data-type="Full-time"><div><h3>Junior Tennis Coach</h3><div class="job-meta"><span>Example Tennis Club</span><span>Middle East</span><span>Full-time</span><span>Package: to be confirmed</span></div></div><div class="job-action"><span class="job-type">Junior Development</span><button class="btn dark" onclick="openModal('apply',this)">REGISTER INTEREST</button></div></article>
+</div><p id="noJobs" role="status" hidden>No example roles match. Try another search or location.</p><div class="demo">These are example listings, not live vacancies. Send us your details and tell us what kind of role you are looking for.</div>
+</div></section>
+<section class="section" id="how"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Simple by design</div><h2>One network. Two sides. No fees.</h2></div><p>Direct connections should be accessible. Tennis Collegium is designed to make international recruitment easier for both professionals and employers.</p></div>
+<div class="steps"><div class="step"><b>STEP 01</b><h3>Create your account</h3><p>Choose a coach or employer account and complete your basic details.</p></div><div class="step"><b>STEP 02</b><h3>Build your profile</h3><p>Add experience, qualifications, location preferences or organisation information.</p></div><div class="step"><b>STEP 03</b><h3>Find your match</h3><p>Search opportunities or discover professionals who fit your needs.</p></div><div class="step"><b>STEP 04</b><h3>Connect directly</h3><p>Apply, review candidates and start a conversation — free of charge.</p></div></div></div></section>
+<section class="banner"><div class="wrap banner-inner"><div><h2>Good people make great tennis.</h2><p>Join a growing international network built around opportunity, professionalism and connection.</p></div><a class="btn" href="#join" onclick="openModal('join')">JOIN TENNIS COLLEGIUM — FREE</a></div></section>
+
+<section class="section" id="give-back" style="background:#fff">
+  <div class="wrap split">
+    <div class="split-copy">
+      <div class="eyebrow">Give back · Grow the next generation</div>
+      <h2>Pass the opportunity on.</h2>
+      <p>Found a coaching job through Tennis Collegium? If you would like to give something back, you can support children who need help accessing sport — including basic tennis equipment such as rackets, shoes and balls.</p>
+      <p>Donations will be entirely voluntary. There will be no fee, obligation or disadvantage for anyone who chooses not to donate.</p>
+      <div class="checks">
+        <div class="check"><i>✓</i> Support is optional — never expected</div>
+        <div class="check"><i>✓</i> Focused on children who need sports equipment</div>
+        <div class="check"><i>✓</i> Donation recipient and use of funds will be transparent</div>
+      </div>
+      <button class="btn dark" onclick="openModal('donation')">SUPPORT THE NEXT GENERATION</button>
+      <p class="demo">Donation payments are not active yet. We will publish a verified beneficiary and a secure payment route before accepting contributions.</p>
+    </div>
+    <div class="split-photo">
+      <img src="https://images.unsplash.com/photo-1560012057-4372e14c5085?auto=format&fit=crop&w=1200&q=85" alt="Tennis racket and ball resting on a blue court">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about"><div class="wrap split"><div class="split-copy"><div class="eyebrow">An IHTA company</div><h2>Built around the international tennis community.</h2><p>Tennis Collegium is an international networking and recruitment platform connecting tennis coaches and employers. It is developed under the umbrella of International Hotel Tennis Academy (IHTA), whose work focuses on tennis programmes, coaching operations and partnerships with hotels and destinations.</p><p>Our purpose is straightforward: make professional opportunities easier to find and make qualified tennis people easier to reach.</p><a class="btn dark" href="https://ihta-website.netlify.app/" target="_blank" rel="noopener">DISCOVER IHTA</a></div><div class="split-photo"><img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=1200&q=85" alt="Tennis player sitting on a hard court with a racket and balls"></div></div></section>
+<section class="section contact" id="contact"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Contact</div><h2>Talk to the founder.</h2></div><p>Whether you coach, run a club or manage a hotel, you can reach our founder, David Jarosinski, directly.</p></div>
+<div class="contact-grid">
+<a class="contact-card" href="https://wa.me/34604244298" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+34 604 24 42 98</strong><em>Open a chat</em></a>
+<a class="contact-card" href="mailto:ihta-academies@proton.me"><span>Email</span><strong>ihta-academies@proton.me</strong><em>Write an email</em></a>
+</div></div></section>
+</main>
+<footer><div class="wrap"><div class="footer-grid"><div><a class="brand" href="#"><span class="mark">TC</span><span>TENNIS COLLEGIUM<small>AN IHTA COMPANY</small></span></a><p>The international tennis network. Connecting tennis professionals, clubs, hotels and academies worldwide.</p></div><div><h4>Explore</h4><a href="#coaches">For Coaches</a><a href="#employers">For Employers</a><a href="#jobs">Find Jobs</a><a href="#how">How It Works</a></div><div><h4>Connect</h4><a href="https://wa.me/34604244298" target="_blank" rel="noopener">WhatsApp: +34 604 24 42 98</a><a href="mailto:ihta-academies@proton.me">ihta-academies@proton.me</a><a href="https://ihta-website.netlify.app/" target="_blank" rel="noopener">IHTA Website</a><a href="#about">About Tennis Collegium</a></div></div><div class="copyright"><span>© 2026 TENNIS COLLEGIUM — AN IHTA COMPANY</span><span>Free access for coaches and employers.</span></div></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" type="button" aria-label="Close">×</button><div class="eyebrow">Tennis Collegium</div><h2 id="modalTitle">Join the network</h2><p id="modalText"></p>
+<form id="enquiry"><label for="fName">Your name</label><input id="fName" required autocomplete="name" placeholder="Full name"><label for="fRole">I am a</label><select id="fRole"><option>Tennis coach / job seeker</option><option>Club / academy / hotel / employer</option></select><label for="fMessage">Message</label><textarea id="fMessage" required></textarea><div class="send"><button class="btn dark" type="submit" value="whatsapp">SEND BY WHATSAPP</button><button class="btn alt" type="submit" value="email">SEND BY EMAIL</button></div><p id="sendStatus" role="status"></p></form>
+<p class="notice" id="modalNotice"></p></div></div>
+<script>
+const WHATSAPP='34604244298',EMAIL='ihta-academies@proton.me';
+const $=id=>document.getElementById(id),modal=$('modal'),form=$('enquiry'),menu=document.querySelector('.menu'),links=$('navlinks');
+const COACH=0,EMPLOYER=1;
+const INTRO='Tell David Jarosinski, our founder, a little about yourself. Your message opens in WhatsApp or your email app, ready for you to send.';
+const KINDS={
+  join:{title:'Join the international network',hint:'Where you are based and what you are looking for'},
+  coach:{title:'Create your free coach profile',role:COACH,hint:'Your experience, qualifications, languages and preferred destinations'},
+  employer:{title:'Register your organisation for free',role:EMPLOYER,hint:'Your organisation, its location and the coach you are looking for'},
+  apply:{title:'Register your interest',role:COACH,hint:'Your experience, availability and preferred destinations',text:'This is an example listing, not a live vacancy. Tell David Jarosinski, our founder, what kind of role you want. Your message opens in WhatsApp or your email app, ready for you to send.'},
+  donation:{title:'Support children through sport',text:'Thank you for considering a contribution. Donations are completely voluntary. We are establishing a transparent partnership with a verified organisation before activating payments. No payment is collected on this site.'}
+};
+let subject='',opener=null;
+function openModal(kind,button){
+  const k=KINDS[kind]||KINDS.join,donation=kind==='donation';
+  opener=document.activeElement;
+  const job=button&&button.closest('.job');
+  subject=job?k.title+': '+job.querySelector('h3').textContent+' ('+job.dataset.location+')':k.title;
+  $('modalTitle').textContent=k.title;
+  $('modalText').textContent=k.text||INTRO;
+  form.hidden=donation;
+  $('fRole').selectedIndex=k.role||0;
+  $('fMessage').placeholder=k.hint||'';
+  $('sendStatus').textContent='';
+  $('modalNotice').textContent=donation?'We will publish the beneficiary, intended use of funds and secure donation link before accepting donations.':'100% free. This website does not store what you type here.';
+  modal.classList.add('open');
+  (donation?modal.querySelector('.close'):$('fName')).focus();
+}
+function closeModal(){modal.classList.remove('open');if(opener)opener.focus()}
+document.querySelectorAll('a[href="#join"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+modal.querySelector('.close').addEventListener('click',closeModal);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeModal()});
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const body=['Hello David,','',$('fMessage').value.trim(),'',$('fName').value.trim(),$('fRole').value].join('\n');
+  if(e.submitter&&e.submitter.value==='email'){
+    location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Tennis Collegium — '+subject)+'&body='+encodeURIComponent(body);
+    $('sendStatus').textContent='Finish sending in your email app. If nothing opened, write to '+EMAIL+'.';
+  }else{
+    window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent('Tennis Collegium — '+subject+'\n\n'+body),'_blank','noopener');
+    $('sendStatus').textContent='Finish sending in WhatsApp. If nothing opened, message +34 604 24 42 98.';
+  }
+});
+function setMenu(open){links.classList.toggle('show',open);menu.setAttribute('aria-expanded',open)}
+menu.addEventListener('click',()=>setMenu(!links.classList.contains('show')));
+links.addEventListener('click',()=>setMenu(false));
+function filterJobs(){
+  const q=$('jobSearch').value.trim().toLowerCase(),l=$('jobLocation').value,t=$('jobType').value;let shown=0;
+  document.querySelectorAll('.job').forEach(j=>{const ok=(!q||j.dataset.search.includes(q))&&(!l||j.dataset.location===l)&&(!t||j.dataset.type===t);j.style.display=ok?'':'none';if(ok)shown++});
+  $('noJobs').hidden=shown>0;
+}
+</script>
+</body></html>
